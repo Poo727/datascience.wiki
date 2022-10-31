@@ -36,4 +36,4 @@ CDOs can be utilized to obtain distinct and quantifiable training results.
 
 To determine the success criteria for data literacy programs, analyze the training objectives and the anticipated outcomes. After completing their training, personnel must be able to learn on the job, which is crucial.
 
-To make training more applicable and to address current skill shortages or knowledge requirements, encourage staff to offer feedback frequently. Set up the distribution and content systems, and give staff members the freedom to put what they've learned into action. To become a certified data scientist, join the best data science course  in Bangalore, designed in partnership with IBM.
+To make training more applicable and to address current skill shortages or knowledge requirements, encourage staff to offer feedback frequently. Set up the distribution and content systems, and give staff members the freedom to put what they've learned into action. To become a certified data scientist, join the best , designed in partnership with IBM.
