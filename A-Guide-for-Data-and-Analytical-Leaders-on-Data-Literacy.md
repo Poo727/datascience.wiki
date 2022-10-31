@@ -6,7 +6,7 @@ According to Gartner, data literacy is the capacity to understand, write, and co
 
 Furthermore, a key element of digital agility is data literacy. The capacity and motivation of an employee to use current and emerging technologies to improve business outcomes are crucial factors.
 
-Data and analytics leaders have access to various data literacy solutions. The most crucial step is identifying a solution that meets your unique requirements. Finding a data literacy technique that works best for you and your team is crucial because there are many different approaches to the topic. You can check [data analytics training in Bangalore](https://www.learnbay.co/data-analytics-course-training-in-bangalore) to learn more about this. 
+Data and analytics leaders have access to various data literacy solutions. The most crucial step is identifying a solution that meets your unique requirements. Finding a data literacy technique that works best for you and your team is crucial because there are many different approaches to the topic. You can check data analytics training in Bangalore to learn more about this. 
 
 Analyze the data literacy in your organization.
 
@@ -36,4 +36,4 @@ CDOs can be utilized to obtain distinct and quantifiable training results.
 
 To determine the success criteria for data literacy programs, analyze the training objectives and the anticipated outcomes. After completing their training, personnel must be able to learn on the job, which is crucial.
 
-To make training more applicable and to address current skill shortages or knowledge requirements, encourage staff to offer feedback frequently. Set up the distribution and content systems, and give staff members the freedom to put what they've learned into action. To become a certified data scientist, join the best , designed in partnership with IBM.
+To make training more applicable and to address current skill shortages or knowledge requirements, encourage staff to offer feedback frequently. Set up the distribution and content systems, and give staff members the freedom to put what they've learned into action. To become a certified data scientist, join the best [Data science course in Bangalore](https://www.learnbay.co/data-science-course-training-in-bangalore), designed in partnership with IBM. 
